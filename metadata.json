@@ -1,0 +1,6 @@
+{
+  "name": "Web to Android Guide",
+  "description": "徒歩旅の記録整理や旅行記を直感的に作成できるアプリ「Michiroku（道録）」",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
